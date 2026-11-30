@@ -1,0 +1,10 @@
+{
+    "glossary-key": {
+        "new": {
+            "multi_factor_auth.send_code.error.limit_reached": {
+                "en_US": "Too many verification codes were requested. Please try again later.",
+                "de_DE": "Es wurden zu viele Bestätigungscodes angefordert. Bitte versuchen Sie es später erneut."
+            }
+        }
+    }
+}
