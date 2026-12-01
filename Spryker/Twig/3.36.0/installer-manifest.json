@@ -1,0 +1,11 @@
+{
+    "configure-module": [
+        {
+            "target": "\\Spryker\\Zed\\Twig\\TwigConfig::addProjectTemplatePaths",
+            "value": {
+                "value": "$paths = APPLICATION_SOURCE_DIR . '/Pyz/%2$s/src/Pyz/Zed/%1$s/Presentation/'; return parent::addProjectTemplatePaths($paths)",
+                "is_literal": true
+            }
+        }
+    ]
+}

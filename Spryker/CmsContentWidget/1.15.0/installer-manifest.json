@@ -1,0 +1,8 @@
+{
+    "configure-module": [
+        {
+            "target": "\\Spryker\\Yves\\CmsContentWidget\\CmsContentWidgetConfig::isTwigContentSandboxEnabled",
+            "value": true
+        }
+    ]
+}
