@@ -1,0 +1,23 @@
+{
+    "configure-module": [
+        {
+            "target": "\\Spryker\\Zed\\CmsBlock\\CmsBlockConfig::isPlaceholderTwigSandboxEnabled",
+            "value": true
+        },
+        {
+            "target": "\\Spryker\\Zed\\CmsBlock\\CmsBlockConfig::getTwigSandboxRestrictedFunctions",
+            "value": {
+                "value": "return array_values(array_diff(parent::getTwigSandboxRestrictedFunctions(), [static::TWIG_FUNCTION_NAME_RENDER, static::TWIG_FUNCTION_NAME_CONTROLLER]))",
+                "is_literal": true
+            }
+        },
+        {
+            "target": "\\Spryker\\Zed\\CmsBlock\\CmsBlockConfig::TWIG_FUNCTION_NAME_RENDER",
+            "value": "render"
+        },
+        {
+            "target": "\\Spryker\\Zed\\CmsBlock\\CmsBlockConfig::TWIG_FUNCTION_NAME_CONTROLLER",
+            "value": "controller"
+        }
+    ]
+}
