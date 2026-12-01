@@ -1,0 +1,7 @@
+{
+    "unwire-widget": [
+        {
+            "source": "\\SprykerShop\\Yves\\BarcodeWidget\\Widget\\BarcodeWidget"
+        }
+    ]
+}
