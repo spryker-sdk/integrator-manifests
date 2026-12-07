@@ -1,0 +1,10 @@
+{
+    "glossary-key": {
+        "new": {
+            "customer.password.recovery.limit_reached": {
+                "en_US": "Too many password reset requests. Please try again later.",
+                "de_DE": "Zu viele Anfragen zum Zurücksetzen des Passworts. Bitte versuchen Sie es später erneut."
+            }
+        }
+    }
+}

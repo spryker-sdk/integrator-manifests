@@ -1,0 +1,16 @@
+{
+    "wire-plugin": [
+        {
+            "target": "\\SprykerShop\\Yves\\CustomerPage\\CustomerPageDependencyProvider::getCustomerForgottenPasswordFormExpanderPlugins",
+            "source": "\\Spryker\\Yves\\Captcha\\Plugin\\CustomerPage\\CustomerForgottenPasswordFormCaptchaExpanderPlugin"
+        },
+        {
+            "target": "\\Spryker\\Zed\\SecurityGui\\SecurityGuiDependencyProvider::getUserPasswordResetRequestFormExpanderPlugins",
+            "source": "\\Spryker\\Zed\\Captcha\\Communication\\Plugin\\SecurityGui\\UserPasswordResetRequestFormCaptchaExpanderPlugin"
+        },
+        {
+            "target": "\\Spryker\\Zed\\SecurityMerchantPortalGui\\SecurityMerchantPortalGuiDependencyProvider::getMerchantPortalPasswordResetRequestFormExpanderPlugins",
+            "source": "\\Spryker\\Zed\\Captcha\\Communication\\Plugin\\SecurityMerchantPortalGui\\MerchantPortalPasswordResetRequestFormCaptchaExpanderPlugin"
+        }
+    ]
+}
