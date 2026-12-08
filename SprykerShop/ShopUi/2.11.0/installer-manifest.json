@@ -1,0 +1,8 @@
+{
+    "wire-plugin": [
+        {
+            "target": "\\Spryker\\Yves\\EventDispatcher\\EventDispatcherDependencyProvider::getEventDispatcherPlugins",
+            "source": "\\SprykerShop\\Yves\\ShopUi\\Plugin\\EventDispatcher\\MemoizedIncludeEventDispatcherPlugin"
+        }
+    ]
+}
