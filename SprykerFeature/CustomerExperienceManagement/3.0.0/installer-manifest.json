@@ -1,0 +1,42 @@
+{
+    "add-config-array-element": [
+        {
+            "target": "\\Spryker\\Zed\\CustomerGroup\\CustomerGroupConfig::getFormTabOrder",
+            "value": "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\CustomerGroup\\ManageRelationsCustomerGroupFormTabExpanderPlugin::TAB_NAME"
+        }
+    ],
+    "wire-plugin": [
+        {
+            "target": "\\Spryker\\Zed\\CustomerGroup\\CustomerGroupDependencyProvider::getCustomerGroupPostSavePlugins",
+            "source": "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\CustomerGroup\\ProductListCustomerGroupPostSavePlugin"
+        },
+        {
+            "target": "\\Spryker\\Zed\\CustomerGroup\\CustomerGroupDependencyProvider::getCustomerGroupFormTabExpanderPlugins",
+            "source": "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\CustomerGroup\\ManageRelationsCustomerGroupFormTabExpanderPlugin"
+        },
+        {
+            "target": "\\Spryker\\Zed\\CustomerGroup\\CustomerGroupDependencyProvider::getCustomerGroupFormExpanderPlugins",
+            "source": "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\CustomerGroup\\ProductListCustomerGroupFormExpanderPlugin"
+        },
+        {
+            "target": "\\Spryker\\Zed\\CustomerGroup\\CustomerGroupDependencyProvider::getCustomerGroupViewExpanderPlugins",
+            "source": "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\CustomerGroup\\ProductListCustomerGroupViewExpanderPlugin"
+        },
+        {
+            "target": "\\Spryker\\Zed\\DataImport\\DataImportDependencyProvider::getDataImporterPlugins",
+            "source": "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\DataImport\\CustomerGroupProductListDataImportPlugin"
+        },
+        {
+            "target": "\\Spryker\\Zed\\ProductList\\ProductListDependencyProvider::getProductListDeletePreCheckPlugins",
+            "source": "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\ProductList\\CustomerGroupProductListDeletePreCheckPlugin"
+        },
+        {
+            "target": "\\Spryker\\Zed\\ProductList\\ProductListDependencyProvider::getCustomerProductListCollectionExpanderPlugins",
+            "source": "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\ProductList\\CustomerGroupCustomerProductListCollectionExpanderPlugin"
+        },
+        {
+            "target": "\\Spryker\\Zed\\ProductListGui\\ProductListGuiDependencyProvider::getProductListUsedByTableExpanderPlugins",
+            "source": "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\ProductListGui\\CustomerGroupProductListUsedByTableExpanderPlugin"
+        }
+    ]
+}
