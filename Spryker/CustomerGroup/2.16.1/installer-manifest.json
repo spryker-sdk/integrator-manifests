@@ -1,0 +1,16 @@
+{
+    "configure-module": [
+        {
+            "previousValue": [
+                "static::FORM_TAB_NAME_GENERAL",
+                "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\CustomerGroup\\CompanyCustomerGroupFormTabExpanderPlugin::TAB_NAME",
+                "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\CustomerGroup\\CompanyBusinessUnitCustomerGroupFormTabExpanderPlugin::TAB_NAME",
+                "static::FORM_TAB_NAME_CUSTOMER_ASSIGNMENT"
+            ],
+            "target": "\\Spryker\\Zed\\CustomerGroup\\CustomerGroupConfig::getFormTabOrder",
+            "value": [
+                "\\SprykerFeature\\Zed\\CustomerExperienceManagement\\Communication\\Plugin\\CustomerGroup\\ManageRelationsCustomerGroupFormTabExpanderPlugin::TAB_NAME"
+            ]
+        }
+    ]
+}
