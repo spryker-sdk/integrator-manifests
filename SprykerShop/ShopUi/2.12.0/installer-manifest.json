@@ -1,0 +1,8 @@
+{
+    "configure-env": [
+        {
+            "target": "\\SprykerShop\\Shared\\ShopUi\\ShopUiConstants::IS_NATIVE_LAZY_LOADING_ENABLED",
+            "value": true
+        }
+    ]
+}
