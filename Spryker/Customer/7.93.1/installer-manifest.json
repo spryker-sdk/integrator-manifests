@@ -1,0 +1,10 @@
+{
+    "glossary-key": {
+        "new": {
+            "customer.validation.name_pattern": {
+                "en_US": "Name contains characters that are not allowed",
+                "de_DE": "Name enthält unzulässige Zeichen"
+            }
+        }
+    }
+}
